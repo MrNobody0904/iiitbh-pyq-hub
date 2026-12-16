@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Adhyaay: IIIT Bhagalpur Study Hub
 
 Adhyaay is a website where IIIT Bhagalpur students can find notes and previous-year question papers.
@@ -109,3 +110,8 @@ From the `Frontend` folder:
 - The website uses the Drive API directly in the browser, so the key must be restricted. It cannot be treated as a private password.
 - Some subject codes are empty, and subjects with the same name may have similar URLs.
 - Assignment data is not connected to a page yet.
+=======
+# adhyaay_remaster
+
+Remastered Adhyaay — IIIT Bhagalpur Study Hub featuring an editorial glassmorphism UI, WebGL live river & animated boats, flying ink-wash birds, dark mode, mobile-first layout, and dedicated Resources, Mentors, and About pages.
+>>>>>>> remaster/main
